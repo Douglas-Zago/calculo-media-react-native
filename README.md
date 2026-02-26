@@ -1,8 +1,8 @@
-# 📱 App de Cálculo de Média
+#  App de Cálculo de Média
 
 O aplicativo é uma ferramenta mobile simples que recebe três notas de um aluno, calcula a média aritmética e informa instantaneamente o status de aprovação.
 
-## ⚙️ Funcionalidades
+##  Funcionalidades
 
 - **Entrada de Notas:** Três campos numéricos para inserção das notas (com suporte a decimais usando ponto ou vírgula).
 - **Cálculo de Média:** Processamento da média aritmética das três notas informadas.
@@ -10,13 +10,13 @@ O aplicativo é uma ferramenta mobile simples que recebe três notas de um aluno
 - **Prevenção de Erros:** Alerta na tela caso o usuário tente calcular deixando algum campo vazio.
 - **UX Básica:** O teclado do celular é ocultado automaticamente após o clique no botão de calcular.
 
-## 🚀 Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 
 - **React Native:** Biblioteca principal para a construção da interface mobile.
 - **Expo:** Framework e plataforma que facilita a criação, build e teste do app nativo.
 - **TypeScript / JSX:** Tipagem e estruturação da interface dentro do código lógico.
 
-## 📱 Como executar o projeto
+##  Como executar o projeto
 
 Para rodar este projeto na sua máquina, você vai precisar do [Node.js](https://nodejs.org/) instalado e do aplicativo **Expo Go** no seu celular.
 
@@ -37,4 +37,4 @@ Para rodar este projeto na sua máquina, você vai precisar do [Node.js](https:/
 
 5. Abra o aplicativo Expo Go no seu smartphone (Android ou iOS) e escaneie o QR Code que aparecerá no terminal. Certifique-se de que o celular e o computador estão na mesma rede Wi-Fi.
 
-Desenvolvido por Douglas Zago 👨‍💻
+Desenvolvido por Douglas Zago.
