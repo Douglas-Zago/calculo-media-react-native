@@ -1,50 +1,40 @@
-# Welcome to your Expo app 👋
+# 📱 App de Cálculo de Média
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+O aplicativo é uma ferramenta mobile simples que recebe três notas de um aluno, calcula a média aritmética e informa instantaneamente o status de aprovação.
 
-## Get started
+## ⚙️ Funcionalidades
 
-1. Install dependencies
+- **Entrada de Notas:** Três campos numéricos para inserção das notas (com suporte a decimais usando ponto ou vírgula).
+- **Cálculo de Média:** Processamento da média aritmética das três notas informadas.
+- **Validação de Status:** Regra de negócio que define se o aluno foi **Aprovado** (média >= 6.0) ou **Reprovado** (média < 6.0), com feedback visual em cores.
+- **Prevenção de Erros:** Alerta na tela caso o usuário tente calcular deixando algum campo vazio.
+- **UX Básica:** O teclado do celular é ocultado automaticamente após o clique no botão de calcular.
 
-   ```bash
-   npm install
-   ```
+## 🚀 Tecnologias Utilizadas
 
-2. Start the app
+- **React Native:** Biblioteca principal para a construção da interface mobile.
+- **Expo:** Framework e plataforma que facilita a criação, build e teste do app nativo.
+- **TypeScript / JSX:** Tipagem e estruturação da interface dentro do código lógico.
 
-   ```bash
-   npx expo start
-   ```
+## 📱 Como executar o projeto
 
-In the output, you'll find options to open the app in a
+Para rodar este projeto na sua máquina, você vai precisar do [Node.js](https://nodejs.org/) instalado e do aplicativo **Expo Go** no seu celular.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+1. Clone este repositório:
+   git clone [https://github.com/SEU_USUARIO/calculo-media-react-native.git] (https://github.com/SEU_USUARIO/calculo-media-react-native.git)
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+2. Entre na pasta do projeto:
 
-## Get a fresh project
+**cd calculo-media-react-native**
 
-When you're ready, run:
+3. Instale as dependências:
 
-```bash
-npm run reset-project
-```
+**npm install**
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+4. Inicie o servidor do Expo:
 
-## Learn more
+**npx expo start**
 
-To learn more about developing your project with Expo, look at the following resources:
+5. Abra o aplicativo Expo Go no seu smartphone (Android ou iOS) e escaneie o QR Code que aparecerá no terminal. Certifique-se de que o celular e o computador estão na mesma rede Wi-Fi.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Desenvolvido por Douglas Zago 👨‍💻
